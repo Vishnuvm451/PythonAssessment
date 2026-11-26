@@ -5,6 +5,7 @@ b = Student('Vishnu','DS2',[90,92,72,86],True)
 
 
 total = a.calculate_total()
+print(total)
 avg_marks = a.calculate_average()
 print(avg_marks)
 grade = a.calculate_grade()
